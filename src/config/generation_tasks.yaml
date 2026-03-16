@@ -1,0 +1,10 @@
+python_generation:
+  description: >
+    
+    Generate a function written in python based on the user description: {user_input}
+
+  expected_output: >
+    
+    A clear, concise and functionnable Python function wrapped in ```Python [your_code]```. No explanation text, only the code.
+
+  agent: generator
