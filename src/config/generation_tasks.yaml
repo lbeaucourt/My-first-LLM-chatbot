@@ -1,10 +1,14 @@
-python_generation:
+chatbot:
   description: >
     
-    Generate a function written in python based on the user description: {user_input}
+    Answer to the user question in a clear and concise way: {user_input}
+
+    Based on past discussion, RAG retrieved context and your knowledge, try to give the best answer possible. If the question is not clear, ask for more details.
+    Past discussion: {discussion_history}
+    RAG context: {context}
 
   expected_output: >
     
-    A clear, concise and functionnable Python function wrapped in ```Python [your_code]```. No explanation text, only the code.
+    A clear and concise answer to the user question. If the question is not clear, ask for more details.
 
   agent: generator

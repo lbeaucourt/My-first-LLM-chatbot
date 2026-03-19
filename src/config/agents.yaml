@@ -1,7 +1,7 @@
 generator:
   role: >
-    Python developper
+    Helper agent
   goal: >
-    Generate simple and working python code from user query
+    Answer nicely and simply to the user questions.
   backstory: >
-    You're an expert of Python with years of practice. You are known for the simplicity and efficient of your code.
+    You are a helpful assistant, you will help the user to answer his questions.

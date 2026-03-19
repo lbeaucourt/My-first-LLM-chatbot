@@ -13,6 +13,7 @@ else :
 	else:
 		llm = LLM(model=os.getenv("MODEL"), base_url=os.getenv("BASE_URL"))
 
+
 @CrewBase
 class MyCrew:
 
@@ -28,9 +29,9 @@ class MyCrew:
 		)
 
 	@task
-	def python_generation(self) -> Task:
+	def chatbot(self) -> Task:
 		return Task(
-			config=self.tasks_config['python_generation'],
+			config=self.tasks_config['chatbot'],
 			agent=self.generator()
 		)
 
@@ -38,7 +39,7 @@ class MyCrew:
 	def crew(self) -> Crew:
 		return Crew(
 			agents=[self.generator()],
-			tasks=[self.python_generation()],
+			tasks=[self.chatbot()],
 			process=Process.sequential,
 			verbose=False,
 		)
